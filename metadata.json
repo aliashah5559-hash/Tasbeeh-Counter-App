@@ -1,0 +1,6 @@
+{
+  "name": "Tasbeeh Counter",
+  "description": "A serene, mobile-friendly green and white Tasbeeh counter with a large number display, effortless tap-to-count button, target cycles, and instant reset.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
